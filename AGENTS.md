@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App structure
+- Keep the birthday experience as a single interactive scrapbook at `/`; gift reveals use accessible dialogs rather than separate pages so discovery progress remains in one session.
+- Keep editable birthday messages and photo slots in `src/lib/birthday-content.ts`; separate supplied personal content from illustration and interaction code.
+- Collectible progress is ephemeral React state, not a stored account or persistent data feature; no backend is needed for this gift experience.
